@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Basic HTML form elements </title>
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend> Comments </legend>
+                Your Comments(textarea):
+                <br>
+                <textarea name="Comments" rows="10" cols="50"></textarea>
+            </fieldset>
+            <hr>
+            <fieldset>
+                <legend> File Upload </legend>
+                <label> Upload a File:</label>
+                <input type="file">
+            </fieldset>
+            <hr>
+            <fieldset>
+                <Legend> Specialized Text Inputs</Legend>
+                <label> Search this site:</label>
+                <input type="search">
+                <br>
+                <label> Your Website URL: </label>
+                <input type="url" value="https://example.com">
+            </fieldset>
+            <hr>
+            <fieldset>
+                <legend> Date & Time </legend>
+                <label> Date:</label>
+                <input type="date">
+                <br>
+                <label> Month:</label>
+                <input type="month">
+                <br>
+                <label> Time:</label>
+                <input type="time">
+            </fieldset>
+            <hr>
+            <fieldset>
+                <legend> Datalist (Suggestion)</legend>
+                Choose a Browser:
+                <input list="browsers" name="os">
+                <datalist id="browsers">
+                    <option value="mac">
+                    <option value="windows">
+                    <option value="linux">
+                </datalist>
+            </fieldset>
+            <hr>
+            <input type="submit" value="submit form">
+            <input type="reset" value="clear form">
+        </form>
+    </body>
+</html>
